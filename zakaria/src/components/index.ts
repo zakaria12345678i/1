@@ -1,0 +1,12 @@
+export { default as DotAnimation } from './DotAnimation';
+export { MatrixRain } from './MatrixRain';
+export { PerformanceMonitor } from './PerformanceMonitor';
+export { default as CelebrationGif } from './CelebrationGif';
+export { default as BirthdayVideo } from './BirthdayVideo';
+export { default as AnimatedCake } from './AnimatedCake';
+export { TypingText } from './TypingText';
+export { default as GifPhase } from './GifPhase';
+export type { Dot, DotAnimationProps } from "./DotAnimation/types";
+export type { CelebrationGifProps } from "./CelebrationGif/types";
+export type { BirthdayVideoProps } from "./BirthdayVideo/types";
+export type { AnimatedCakeProps } from "./AnimatedCake/types"; 

@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #000;
+    overflow: hidden;
+    height: 100vh;
+}
+
+.container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* GIF Container */
+.gif-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.gif-container.fade-out {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.8);
+}
+
+.heart-gif {
+    max-width: 90vw;
+    max-height: 90vh;
+    width: auto;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(255, 105, 180, 0.3);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Heart Canvas */
+.heart-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 5;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.heart-canvas.fade-in {
+    opacity: 1;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .heart-gif {
+        max-width: 95vw;
+        max-height: 80vh;
+        border-radius: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .heart-gif {
+        max-width: 98vw;
+        max-height: 75vh;
+        border-radius: 12px;
+    }
+}
+
+/* Smooth animations for all elements */
+* {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Loading state */
+.loading {
+    opacity: 0.7;
+    transform: scale(0.95);
+}
+
+/* Error state */
+.error {
+    opacity: 0.5;
+    filter: grayscale(1);
+}
+
